@@ -1,0 +1,14 @@
+export default function SectionHeading({
+  eyebrow,
+  title,
+  description,
+  align = 'left',
+}) {
+  return (
+    <div className={`section-heading section-heading-${align}`} data-reveal>
+      <span className="section-eyebrow">{eyebrow}</span>
+      <h2>{title}</h2>
+      <p>{description}</p>
+    </div>
+  );
+}
